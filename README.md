@@ -8,4 +8,8 @@
 
 My stats:
 
+![Contributions in the last year](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lamelihuynh&theme=github)
+
+![Top languages by repository](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lamelihuynh&theme=github) ![Contribution streak](https://streak-stats.demolab.com/?user=lamelihuynh)
+
 Nice to meet you!!!
